@@ -26,6 +26,8 @@
 | Project | Description | Link |
 | :--- | :--- | :--- |
 | **CausalAgent** | 一个集成了 AGENT 的因果分析工具。它能够自动识别因果关系，生成专业的分析报告，并提供可交互的因果图谱。 | [View Project](https://github.com/Heyflyingpig/CausalAgent) |
+| **Quiet** | 极速原生笔记应用与富文本编辑器 | [View Project](https://github.com/s1dashu/quiet-md) |
+
 
 ### Article
 1. **CausalAgent: A Conversational Multi-Agent System for End-to-End Causal Inference(IUI2026)**
